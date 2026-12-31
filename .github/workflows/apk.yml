@@ -1,3 +1,4 @@
+
 name: Build APK
 on: [push, workflow_dispatch]
 jobs:
@@ -5,8 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o NOVEX-LIVE-v6.zip -d src
-      - run: sed -i '/^import android.os.Bundle/a import androidx.activity.compose.setContent' src/app/src/main/java/com/novex/livestudio/MainActivity.kt
+      - run: unzip -o NOVEX-LIVE-v14.zip -d src
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
